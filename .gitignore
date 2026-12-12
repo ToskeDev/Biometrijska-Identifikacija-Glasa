@@ -1,0 +1,26 @@
+﻿# Python okruzenje
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Privatni podaci i glasovni snimci
+data/
+recordings/
+*.wav
+*.mp3
+*.flac
+
+# Modeli i rezultati
+models/
+results/
+
+# Referentni projekti i rezervne kopije
+reference/
+*backup*
+*.zip
+
+# Sistemski i privremeni fajlovi
+.DS_Store
+Thumbs.db
+.env

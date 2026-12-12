@@ -1,0 +1,13 @@
+﻿--extra-index-url https://download.pytorch.org/whl/cpu
+
+torch==2.6.0
+torchaudio==2.6.0
+numpy==1.26.4
+SpeechBrain==1.0.3
+soundfile==0.13.1
+scipy==1.15.3
+scikit-learn==1.7.2
+sounddevice==0.5.3
+Pillow==13.0.0
+huggingface_hub==0.36.0
+pydub==0.25.1
